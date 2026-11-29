@@ -37,25 +37,45 @@ For Ubuntu and related distributions, set up Flatpak and Flathub by following th
 
 During Linux installation, choose the full or additional-software option when offered, including office software and third-party drivers. This should install LibreOffice and the bundled utilities up front.
 
-Install these applications afterward:
+### Applications
 
-- [Android Studio](https://developer.android.com/studio)
-- [Brave Browser](https://brave.com/download/)
+Install entries marked **Flatpak** through the software center using Flathub.
+
+- [Android Studio (Flatpak)](https://flathub.org/en/apps/com.google.AndroidStudio)
+- [Brave Browser (Flatpak)](https://brave.com/download/)
 - [ChatGPT / Codex](https://learn.chatgpt.com/docs/linux/linux-app)
-- [DBeaver Community Edition (CE)](https://dbeaver.io/download/)
+- [Chromium (Flatpak)](https://flathub.org/en/apps/org.chromium.Chromium)
+- [DBeaver Community Edition (Flatpak)](https://flathub.org/en/apps/io.dbeaver.DBeaverCommunity)
 - [Docker Desktop](https://docs.docker.com/desktop/setup/install/linux/)
-- [GNOME Tweaks](https://gitlab.gnome.org/GNOME/gnome-tweaks)
-- [Insomnia](https://insomnia.rest/download)
-- [LocalSend](https://localsend.org/download)
-- [OBS Studio](https://obsproject.com/download)
-- [Obsidian](https://obsidian.md/download)
-- [Planify](https://useplanify.com/)
-- [Postman](https://www.postman.com/downloads/)
-- [Super Productivity](https://super-productivity.com/download/)
-- [Termius](https://termius.com/download/linux)
-- [Thunderbird](https://www.thunderbird.net/en-US/download/) (if no email client is included)
+- [GNOME Tweaks (Flatpak)](https://gitlab.gnome.org/GNOME/gnome-tweaks)
+- [Insomnia (Flatpak)](https://flathub.org/en/apps/rest.insomnia.Insomnia)
+- [LocalSend (Flatpak)](https://localsend.org/download)
+- [OBS Studio (Flatpak)](https://flathub.org/en/apps/com.obsproject.Studio)
+- [Obsidian (Flatpak)](https://flathub.org/en/apps/md.obsidian.Obsidian)
+- [Planify (Flatpak)](https://flathub.org/en/apps/io.github.alainm23.planify)
+- [Super Productivity (Flatpak)](https://flathub.org/en/apps/com.super_productivity.SuperProductivity)
+- [Termius (Flatpak)](https://flathub.org/en/apps/com.termius.Termius)
+- [Thunderbird (Flatpak)](https://www.thunderbird.net/en-US/download/) (if no email client is included)
 - [Visual Studio Code](https://code.visualstudio.com/download)
 - [Zed](https://zed.dev/download)
+
+GNOME Tweaks is not available on Flathub; install it from the distribution's software center or package repository.
+
+### Development tools
+
+- [OpenCode CLI](https://opencode.ai/terminal)
+- [OpenCode Desktop](https://opencode.ai/download)
+
+### Programming languages
+
+- [Node.js](https://nodejs.org/en/download)
+- [Python 3](https://www.python.org/downloads/)
+
+On Debian-based distributions, install Python 3 and make `python` run Python 3 with:
+
+```sh
+sudo apt install python3 python-is-python3
+```
 
 ## 5. GNOME desktop configuration
 
