@@ -51,7 +51,15 @@ Document the desktop settings to restore after installation.
 
 ### GNOME extensions
 
-<!-- Add extension names, installation sources, and configuration steps here. -->
+Install the extensions below from their official GNOME Extensions pages. Check the page for GNOME Shell version compatibility, then turn on the install switch and confirm. Use the GNOME Extensions app to manage them afterward if needed.
+
+1. [**Blur my Shell**](https://extensions.gnome.org/extension/3193/blur-my-shell/) — adds blur and glass-like effects to GNOME Shell surfaces, including the panel, dash, and overview. Use its preferences to tune the blur style and intensity.
+2. [**Caffeine**](https://extensions.gnome.org/extension/517/caffeine/) — provides a toggle to prevent the screen from blanking and the system from automatically suspending while you need it to stay awake.
+3. [**Clipboard Indicator**](https://extensions.gnome.org/extension/779/clipboard-indicator/) — keeps a clipboard history for text and copied images. Open its preferences to adjust history behavior.
+4. [**Dhruva**](https://extensions.gnome.org/extension/9495/dhruva/) — provides a customizable dock with presets such as macOS Dock and Windows 11 Taskbar. After installing and enabling it, open Dhruva’s preferences, choose **Import** / **Import Profile**, and select [`config/dhruva_config.json`](config/dhruva_config.json) to apply this repository’s styling and settings.
+5. [**GSConnect**](https://extensions.gnome.org/extension/1319/gsconnect/) — connects GNOME with a mobile phone through KDE Connect, enabling phone and desktop integration such as notifications and file sharing. Install KDE Connect on the phone, then pair it with GSConnect.
+
+**Skip Dash to Panel.** It is disabled in the reference setup and is not part of this configuration.
 
 ## 5. Accounts, files, and backups
 
