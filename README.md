@@ -60,6 +60,17 @@ Install entries marked **Flatpak** through the software center using Flathub.
 - [Visual Studio Code](https://code.visualstudio.com/download)
 - [Zed](https://zed.dev/download)
 
+### Visual Studio Code configuration
+
+The current user settings, keyboard shortcuts, and extension IDs are saved in [`config/vscode/`](config/vscode/). From the repository root, restore them after installing VS Code:
+
+```sh
+mkdir -p ~/.config/Code/User
+cp config/vscode/settings.json ~/.config/Code/User/settings.json
+cp config/vscode/keybindings.json ~/.config/Code/User/keybindings.json
+xargs -r -n 1 code --install-extension < config/vscode/extensions.txt
+```
+
 GNOME Tweaks is not available on Flathub; install it from the distribution's software center or package repository.
 
 ### Chrome extensions
