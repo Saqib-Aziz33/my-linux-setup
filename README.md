@@ -69,11 +69,7 @@ GNOME Tweaks is not available on Flathub; install it from the distribution's sof
 
 ### Node.js
 
-Install and manage Node.js with [NVM](https://github.com/nvm-sh/nvm). After installing NVM, install the latest LTS release:
-
-```sh
-nvm install --lts
-```
+Install [Node.js](https://nodejs.org/en/download/) using NVM so multiple Node.js versions can be managed.
 
 ### Python
 
