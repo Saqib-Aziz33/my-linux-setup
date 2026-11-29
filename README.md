@@ -29,7 +29,11 @@ The screenshot below shows the desktop this setup is based on. Update it when th
    # Add commands and note any reboot requirements
    ```
 
-## 3. Essential applications
+## 3. Enable Flatpak and Flathub
+
+For Ubuntu and related distributions, set up Flatpak and Flathub by following the [official setup guide](https://flathub.org/en/setup).
+
+## 4. Essential applications
 
 Record each application and how it should be installed so the setup can be repeated consistently.
 
@@ -37,7 +41,7 @@ Record each application and how it should be installed so the setup can be repea
 | --- | --- | --- |
 |  |  |  |
 
-## 4. GNOME desktop configuration
+## 5. GNOME desktop configuration
 
 Document the desktop settings to restore after installation.
 
@@ -61,18 +65,18 @@ Install the extensions below from their official GNOME Extensions pages. Check t
 
 **Skip Dash to Panel.** It is disabled in the reference setup and is not part of this configuration.
 
-## 5. Accounts, files, and backups
+## 6. Accounts, files, and backups
 
 - **Accounts to sign in to:**
 - **Files or settings to restore:**
 - **Backup location and restore steps:**
 - **Secrets or credentials:** <!-- Never store passwords, private keys, or tokens in this repository. -->
 
-## 6. Optional tools and adjustments
+## 7. Optional tools and adjustments
 
 <!-- Add optional utilities, shell configuration, development tools, or other machine-specific steps. -->
 
-## 7. Final checks
+## 8. Final checks
 
 - [ ] System updates are installed.
 - [ ] Required hardware works (network, graphics, audio, and peripherals).
