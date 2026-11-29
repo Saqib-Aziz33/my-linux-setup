@@ -42,20 +42,21 @@ During Linux installation, choose the full or additional-software option when of
 Install entries marked **Flatpak** through the software center using Flathub.
 
 - [Android Studio (Flatpak)](https://flathub.org/en/apps/com.google.AndroidStudio)
-- [Brave Browser (Flatpak)](https://brave.com/download/)
+- [Brave Browser](https://brave.com/download/)
 - [ChatGPT / Codex](https://learn.chatgpt.com/docs/linux/linux-app)
 - [Chromium (Flatpak)](https://flathub.org/en/apps/org.chromium.Chromium)
 - [DBeaver Community Edition (Flatpak)](https://flathub.org/en/apps/io.dbeaver.DBeaverCommunity)
 - [Docker Desktop](https://docs.docker.com/desktop/setup/install/linux/)
-- [GNOME Tweaks (Flatpak)](https://gitlab.gnome.org/GNOME/gnome-tweaks)
+- [GNOME Extensions (Flatpak)](https://flathub.org/en/apps/org.gnome.Extensions)
+- [GNOME Tweaks](https://gitlab.gnome.org/GNOME/gnome-tweaks)
 - [Insomnia (Flatpak)](https://flathub.org/en/apps/rest.insomnia.Insomnia)
-- [LocalSend (Flatpak)](https://localsend.org/download)
+- [LocalSend](https://localsend.org/download)
 - [OBS Studio (Flatpak)](https://flathub.org/en/apps/com.obsproject.Studio)
 - [Obsidian (Flatpak)](https://flathub.org/en/apps/md.obsidian.Obsidian)
 - [Planify (Flatpak)](https://flathub.org/en/apps/io.github.alainm23.planify)
 - [Super Productivity (Flatpak)](https://flathub.org/en/apps/com.super_productivity.SuperProductivity)
 - [Termius (Flatpak)](https://flathub.org/en/apps/com.termius.Termius)
-- [Thunderbird (Flatpak)](https://www.thunderbird.net/en-US/download/) (if no email client is included)
+- [Thunderbird](https://www.thunderbird.net/en-US/download/) (if no email client is included)
 - [Visual Studio Code](https://code.visualstudio.com/download)
 - [Zed](https://zed.dev/download)
 
@@ -90,7 +91,40 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 uv python install <version>
 ```
 
-## 5. GNOME desktop configuration
+## 5. Git and GitHub setup
+
+Install [Git](https://git-scm.com/downloads/) and [GitHub CLI (`gh`)](https://cli.github.com/) from the distribution's software center or package manager.
+
+Set your Git commit name and email. Replace the example values with your own:
+
+```sh
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+Generate a GitHub SSH key using your GitHub email. Accept the default key-file path when prompted, and set a passphrase if desired:
+
+If `~/.ssh/id_ed25519` already exists, do not overwrite it; reuse that key or choose a different filename.
+
+```sh
+ssh-keygen -t ed25519 -C "you@example.com"
+```
+
+Display the public key, then copy its output:
+
+```sh
+cat ~/.ssh/id_ed25519.pub
+```
+
+Add the copied key in [GitHub Settings → SSH and GPG keys](https://github.com/settings/keys).
+
+Authenticate GitHub CLI and select SSH as the preferred Git protocol when prompted:
+
+```sh
+gh auth login
+```
+
+## 6. GNOME desktop configuration
 
 Document the desktop settings to restore after installation.
 
@@ -114,18 +148,18 @@ Install the extensions below from their official GNOME Extensions pages. Check t
 
 **Skip Dash to Panel.** It is disabled in the reference setup and is not part of this configuration.
 
-## 6. Accounts, files, and backups
+## 7. Accounts, files, and backups
 
 - **Accounts to sign in to:**
 - **Files or settings to restore:**
 - **Backup location and restore steps:**
 - **Secrets or credentials:** <!-- Never store passwords, private keys, or tokens in this repository. -->
 
-## 7. Optional tools and adjustments
+## 8. Optional tools and adjustments
 
 <!-- Add optional utilities, shell configuration, development tools, or other machine-specific steps. -->
 
-## 8. Final checks
+## 9. Final checks
 
 - [ ] System updates are installed.
 - [ ] Required hardware works (network, graphics, audio, and peripherals).
