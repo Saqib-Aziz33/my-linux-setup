@@ -35,11 +35,27 @@ For Ubuntu and related distributions, set up Flatpak and Flathub by following th
 
 ## 4. Essential applications
 
-Record each application and how it should be installed so the setup can be repeated consistently.
+During Linux installation, choose the full or additional-software option when offered, including office software and third-party drivers. This should install LibreOffice and the bundled utilities up front.
 
-| Application | Purpose | Installation method or command |
-| --- | --- | --- |
-|  |  |  |
+Install these applications afterward:
+
+- [Android Studio](https://developer.android.com/studio)
+- [Brave Browser](https://brave.com/download/)
+- [ChatGPT / Codex](https://learn.chatgpt.com/docs/linux/linux-app)
+- [DBeaver Community Edition (CE)](https://dbeaver.io/download/)
+- [Docker Desktop](https://docs.docker.com/desktop/setup/install/linux/)
+- [GNOME Tweaks](https://gitlab.gnome.org/GNOME/gnome-tweaks)
+- [Insomnia](https://insomnia.rest/download)
+- [LocalSend](https://localsend.org/download)
+- [OBS Studio](https://obsproject.com/download)
+- [Obsidian](https://obsidian.md/download)
+- [Planify](https://useplanify.com/)
+- [Postman](https://www.postman.com/downloads/)
+- [Super Productivity](https://super-productivity.com/download/)
+- [Termius](https://termius.com/download/linux)
+- [Thunderbird](https://www.thunderbird.net/en-US/download/) (if no email client is included)
+- [Visual Studio Code](https://code.visualstudio.com/download)
+- [Zed](https://zed.dev/download)
 
 ## 5. GNOME desktop configuration
 
