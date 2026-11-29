@@ -62,6 +62,28 @@ Install entries marked **Flatpak** through the software center using Flathub.
 
 GNOME Tweaks is not available on Flathub; install it from the distribution's software center or package repository.
 
+### Chrome extensions
+
+Reinstall these from the [Chrome Web Store](https://chromewebstore.google.com/). Versions are recorded from the current browser inventory.
+
+| Extension | Version | Chrome Web Store ID |
+| --- | --- | --- |
+| [AdBlock — block ads across the web](https://chromewebstore.google.com/detail/gighmmpiobklfepjocnamgkkbiglidom) | 6.55.0 | `gighmmpiobklfepjocnamgkkbiglidom` |
+| [AdGuard AdBlocker](https://chromewebstore.google.com/detail/bgnkhhnnamicmpeenaelnjfhikgbkllg) | 5.5.4.83 | `bgnkhhnnamicmpeenaelnjfhikgbkllg` |
+| [Awesome Screen Recorder & Screenshot](https://chromewebstore.google.com/detail/nlipoenfbbikpbjkfpfillcgkoblgpmj) | 4.4.45 | `nlipoenfbbikpbjkfpfillcgkoblgpmj` |
+| [Clear Cache](https://chromewebstore.google.com/detail/cppjkneekbjaeellbfkmgnhonkkjfpdn) | 2.5.2-build.6 | `cppjkneekbjaeellbfkmgnhonkkjfpdn` |
+| [daily.dev](https://chromewebstore.google.com/detail/jlmpjdjjbgclbocgajdjefcidcncaied) | 3.47.27 | `jlmpjdjjbgclbocgajdjefcidcncaied` |
+| [Fake Filler](https://chromewebstore.google.com/detail/bnjjngeaknajbdcgpfkgnonkmififhfo) | 4.1.0 | `bnjjngeaknajbdcgpfkgnonkmififhfo` |
+| [GNOME Shell integration](https://chromewebstore.google.com/detail/gphhapmejobijbbhgpjhcjognlahblep) | 12.1 | `gphhapmejobijbbhgpjhcjognlahblep` |
+| [JSON Formatter](https://chromewebstore.google.com/detail/bcjindcccaagfpapjjmafapmmgkkhgoa) | 0.10.2 | `bcjindcccaagfpapjjmafapmmgkkhgoa` |
+| [Plasma Integration](https://chromewebstore.google.com/detail/cimiefiiaegbelhefglklhhakcgmhkai) | 2.2.1 | `cimiefiiaegbelhefglklhhakcgmhkai` |
+| [React Developer Tools](https://chromewebstore.google.com/detail/fmkadmapgofadopljbjfkapdkoienihi) | 8.0.0 | `fmkadmapgofadopljbjfkapdkoienihi` |
+| [Session Buddy — Tab & Bookmark Manager](https://chromewebstore.google.com/detail/edacconmaakjimmfgnblocblbcdcpbko) | 4.1.2 | `edacconmaakjimmfgnblocblbcdcpbko` |
+| [Wappalyzer — Technology profiler](https://chromewebstore.google.com/detail/gppongmhjkpfnbhagpmjfkannfbllamg) | 6.12.9 | `gppongmhjkpfnbhagpmjfkannfbllamg` |
+| [Web Developer, Visual CSS Editor, Utility Tools, Responsive Viewer](https://chromewebstore.google.com/detail/pgnebnklebakipgkbckfbennpcjepdkh) | 0.0.5.17 | `pgnebnklebakipgkbckfbennpcjepdkh` |
+
+Plasma Integration is included in the inventory but applies only to KDE Plasma.
+
 ### Development tools
 
 - [OpenCode CLI](https://opencode.ai/terminal)
