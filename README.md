@@ -65,16 +65,33 @@ GNOME Tweaks is not available on Flathub; install it from the distribution's sof
 
 - [OpenCode CLI](https://opencode.ai/terminal)
 - [OpenCode Desktop](https://opencode.ai/download)
+- [Warp Terminal](https://www.warp.dev/download)
 
-### Programming languages
+### Node.js
 
-- [Node.js](https://nodejs.org/en/download)
+Install and manage Node.js with [NVM](https://github.com/nvm-sh/nvm). After installing NVM, install the latest LTS release:
+
+```sh
+nvm install --lts
+```
+
+### Python
+
 - [Python 3](https://www.python.org/downloads/)
 
 On Debian-based distributions, install Python 3 and make `python` run Python 3 with:
 
 ```sh
 sudo apt install python3 python-is-python3
+```
+
+### uv
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) to manage Python versions and project environments:
+
+```sh
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv python install <version>
 ```
 
 ## 5. GNOME desktop configuration
