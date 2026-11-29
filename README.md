@@ -129,7 +129,7 @@ gh auth login
 Document the desktop settings to restore after installation.
 
 - **Appearance and theme:**
-- **Wallpaper:**
+- **Wallpaper:** [macOS stock wallpapers](https://4kwallpapers.com/macos-stock-wallpapers/)
 - **Dock / panel:**
 - **Display and scaling:**
 - **Keyboard and shortcuts:**
