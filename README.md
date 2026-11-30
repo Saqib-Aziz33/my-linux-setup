@@ -43,6 +43,7 @@ Install entries marked **Flatpak** through the software center using Flathub.
 - [GNOME Extensions (Flatpak)](https://flathub.org/en/apps/org.gnome.Extensions)
 - [GNOME Tweaks](https://gitlab.gnome.org/GNOME/gnome-tweaks)
 - [Insomnia (Flatpak)](https://flathub.org/en/apps/rest.insomnia.Insomnia)
+- [KeePassXC](https://keepassxc.org/download/)
 - [LocalSend](https://localsend.org/download)
 - [MongoDB Compass](https://www.mongodb.com/try/download/compass)
 - [OBS Studio (Flatpak)](https://flathub.org/en/apps/com.obsproject.Studio)
