@@ -51,6 +51,7 @@ Install entries marked **Flatpak** through the software center using Flathub.
 - [GNOME Tweaks](https://gitlab.gnome.org/GNOME/gnome-tweaks)
 - [Insomnia (Flatpak)](https://flathub.org/en/apps/rest.insomnia.Insomnia)
 - [LocalSend](https://localsend.org/download)
+- [MongoDB Compass](https://www.mongodb.com/try/download/compass)
 - [OBS Studio (Flatpak)](https://flathub.org/en/apps/com.obsproject.Studio)
 - [Obsidian (Flatpak)](https://flathub.org/en/apps/md.obsidian.Obsidian)
 - [Planify (Flatpak)](https://flathub.org/en/apps/io.github.alainm23.planify)
