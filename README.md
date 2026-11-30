@@ -39,7 +39,6 @@ Install entries marked **Flatpak** through the software center using Flathub.
 - [ChatGPT / Codex](https://learn.chatgpt.com/docs/linux/linux-app)
 - [Chromium (Flatpak)](https://flathub.org/en/apps/org.chromium.Chromium)
 - [DBeaver Community Edition (Flatpak)](https://flathub.org/en/apps/io.dbeaver.DBeaverCommunity)
-- [Docker Desktop](https://docs.docker.com/desktop/setup/install/linux/)
 - [GNOME Extensions (Flatpak)](https://flathub.org/en/apps/org.gnome.Extensions)
 - [GNOME Tweaks](https://gitlab.gnome.org/GNOME/gnome-tweaks)
 - [Insomnia (Flatpak)](https://flathub.org/en/apps/rest.insomnia.Insomnia)
@@ -50,12 +49,21 @@ Install entries marked **Flatpak** through the software center using Flathub.
 - [Obsidian (Flatpak)](https://flathub.org/en/apps/md.obsidian.Obsidian)
 - [Planify (Flatpak)](https://flathub.org/en/apps/io.github.alainm23.planify)
 - [Super Productivity (Flatpak)](https://flathub.org/en/apps/com.super_productivity.SuperProductivity)
-- [Termius (Flatpak)](https://flathub.org/en/apps/com.termius.Termius)
 - [Thunderbird](https://www.thunderbird.net/en-US/download/) (if no email client is included)
+
+GNOME Tweaks is not available on Flathub; install it from the distribution's software center or package repository.
+
+### Developer tools
+
+- [Docker Desktop](https://docs.docker.com/desktop/setup/install/linux/)
+- [OpenCode CLI](https://opencode.ai/terminal)
+- [OpenCode Desktop](https://opencode.ai/download)
+- [Termius (Flatpak)](https://flathub.org/en/apps/com.termius.Termius) — SSH client
 - [Visual Studio Code](https://code.visualstudio.com/download)
+- [Warp Terminal](https://www.warp.dev/download)
 - [Zed](https://zed.dev/download)
 
-### Visual Studio Code configuration
+#### Visual Studio Code configuration
 
 The current user settings, keyboard shortcuts, and extension IDs are saved in [`config/vscode/`](config/vscode/). From the repository root, restore them after installing VS Code:
 
@@ -66,41 +74,11 @@ cp config/vscode/keybindings.json ~/.config/Code/User/keybindings.json
 xargs -r -n 1 code --install-extension < config/vscode/extensions.txt
 ```
 
-GNOME Tweaks is not available on Flathub; install it from the distribution's software center or package repository.
-
-### Chrome extensions
-
-Reinstall these from the [Chrome Web Store](https://chromewebstore.google.com/). Versions are recorded from the current browser inventory.
-
-| Extension | Version | Chrome Web Store ID |
-| --- | --- | --- |
-| [AdBlock — block ads across the web](https://chromewebstore.google.com/detail/gighmmpiobklfepjocnamgkkbiglidom) | 6.55.0 | `gighmmpiobklfepjocnamgkkbiglidom` |
-| [AdGuard AdBlocker](https://chromewebstore.google.com/detail/bgnkhhnnamicmpeenaelnjfhikgbkllg) | 5.5.4.83 | `bgnkhhnnamicmpeenaelnjfhikgbkllg` |
-| [Awesome Screen Recorder & Screenshot](https://chromewebstore.google.com/detail/nlipoenfbbikpbjkfpfillcgkoblgpmj) | 4.4.45 | `nlipoenfbbikpbjkfpfillcgkoblgpmj` |
-| [Clear Cache](https://chromewebstore.google.com/detail/cppjkneekbjaeellbfkmgnhonkkjfpdn) | 2.5.2-build.6 | `cppjkneekbjaeellbfkmgnhonkkjfpdn` |
-| [daily.dev](https://chromewebstore.google.com/detail/jlmpjdjjbgclbocgajdjefcidcncaied) | 3.47.27 | `jlmpjdjjbgclbocgajdjefcidcncaied` |
-| [Fake Filler](https://chromewebstore.google.com/detail/bnjjngeaknajbdcgpfkgnonkmififhfo) | 4.1.0 | `bnjjngeaknajbdcgpfkgnonkmififhfo` |
-| [GNOME Shell integration](https://chromewebstore.google.com/detail/gphhapmejobijbbhgpjhcjognlahblep) | 12.1 | `gphhapmejobijbbhgpjhcjognlahblep` |
-| [JSON Formatter](https://chromewebstore.google.com/detail/bcjindcccaagfpapjjmafapmmgkkhgoa) | 0.10.2 | `bcjindcccaagfpapjjmafapmmgkkhgoa` |
-| [Plasma Integration](https://chromewebstore.google.com/detail/cimiefiiaegbelhefglklhhakcgmhkai) | 2.2.1 | `cimiefiiaegbelhefglklhhakcgmhkai` |
-| [React Developer Tools](https://chromewebstore.google.com/detail/fmkadmapgofadopljbjfkapdkoienihi) | 8.0.0 | `fmkadmapgofadopljbjfkapdkoienihi` |
-| [Session Buddy — Tab & Bookmark Manager](https://chromewebstore.google.com/detail/edacconmaakjimmfgnblocblbcdcpbko) | 4.1.2 | `edacconmaakjimmfgnblocblbcdcpbko` |
-| [Wappalyzer — Technology profiler](https://chromewebstore.google.com/detail/gppongmhjkpfnbhagpmjfkannfbllamg) | 6.12.9 | `gppongmhjkpfnbhagpmjfkannfbllamg` |
-| [Web Developer, Visual CSS Editor, Utility Tools, Responsive Viewer](https://chromewebstore.google.com/detail/pgnebnklebakipgkbckfbennpcjepdkh) | 0.0.5.17 | `pgnebnklebakipgkbckfbennpcjepdkh` |
-
-Plasma Integration is included in the inventory but applies only to KDE Plasma.
-
-### Development tools
-
-- [OpenCode CLI](https://opencode.ai/terminal)
-- [OpenCode Desktop](https://opencode.ai/download)
-- [Warp Terminal](https://www.warp.dev/download)
-
-### Node.js
+#### Node.js
 
 Install [Node.js](https://nodejs.org/en/download/) using NVM so multiple Node.js versions can be managed.
 
-### Python
+#### Python
 
 - [Python 3](https://www.python.org/downloads/)
 
@@ -110,7 +88,7 @@ On Debian-based distributions, install Python 3 and make `python` run Python 3 w
 sudo apt install python3 python-is-python3
 ```
 
-### uv
+#### uv
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/) to manage Python versions and project environments:
 
@@ -118,6 +96,25 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/) to manage 
 curl -LsSf https://astral.sh/uv/install.sh | sh
 uv python install <version>
 ```
+
+### Chrome extensions
+
+Reinstall these from the [Chrome Web Store](https://chromewebstore.google.com/).
+
+| Extension | Chrome Web Store ID |
+| --- | --- |
+| [AdBlock — block ads across the web](https://chromewebstore.google.com/detail/gighmmpiobklfepjocnamgkkbiglidom) | `gighmmpiobklfepjocnamgkkbiglidom` |
+| [AdGuard AdBlocker](https://chromewebstore.google.com/detail/bgnkhhnnamicmpeenaelnjfhikgbkllg) | `bgnkhhnnamicmpeenaelnjfhikgbkllg` |
+| [Awesome Screen Recorder & Screenshot](https://chromewebstore.google.com/detail/nlipoenfbbikpbjkfpfillcgkoblgpmj) | `nlipoenfbbikpbjkfpfillcgkoblgpmj` |
+| [Clear Cache](https://chromewebstore.google.com/detail/cppjkneekbjaeellbfkmgnhonkkjfpdn) | `cppjkneekbjaeellbfkmgnhonkkjfpdn` |
+| [daily.dev](https://chromewebstore.google.com/detail/jlmpjdjjbgclbocgajdjefcidcncaied) | `jlmpjdjjbgclbocgajdjefcidcncaied` |
+| [Fake Filler](https://chromewebstore.google.com/detail/bnjjngeaknajbdcgpfkgnonkmififhfo) | `bnjjngeaknajbdcgpfkgnonkmififhfo` |
+| [GNOME Shell integration](https://chromewebstore.google.com/detail/gphhapmejobijbbhgpjhcjognlahblep) | `gphhapmejobijbbhgpjhcjognlahblep` |
+| [JSON Formatter](https://chromewebstore.google.com/detail/bcjindcccaagfpapjjmafapmmgkkhgoa) | `bcjindcccaagfpapjjmafapmmgkkhgoa` |
+| [React Developer Tools](https://chromewebstore.google.com/detail/fmkadmapgofadopljbjfkapdkoienihi) | `fmkadmapgofadopljbjfkapdkoienihi` |
+| [Session Buddy — Tab & Bookmark Manager](https://chromewebstore.google.com/detail/edacconmaakjimmfgnblocblbcdcpbko) | `edacconmaakjimmfgnblocblbcdcpbko` |
+| [Wappalyzer — Technology profiler](https://chromewebstore.google.com/detail/gppongmhjkpfnbhagpmjfkannfbllamg) | `gppongmhjkpfnbhagpmjfkannfbllamg` |
+| [Web Developer, Visual CSS Editor, Utility Tools, Responsive Viewer](https://chromewebstore.google.com/detail/pgnebnklebakipgkbckfbennpcjepdkh) | `pgnebnklebakipgkbckfbennpcjepdkh` |
 
 ## 5. Git and GitHub setup
 
