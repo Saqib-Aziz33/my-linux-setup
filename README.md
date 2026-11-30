@@ -20,14 +20,7 @@ The screenshot below shows the desktop this setup is based on. Update it when th
 ## 2. First boot
 
 1. Connect to the network and complete any initial setup prompts.
-2. Install available system updates:
-   ```sh
-   # Add the update command for this distribution
-   ```
-3. Install required firmware, graphics drivers, or device support:
-   ```sh
-   # Add commands and note any reboot requirements
-   ```
+2. Update everything using the distribution’s system updater or Software/App Center.
 
 ## 3. Enable Flatpak and Flathub
 
