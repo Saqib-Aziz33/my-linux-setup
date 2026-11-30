@@ -12,7 +12,7 @@ The screenshot below shows the desktop this setup is based on. Update it when th
 
 ## 1. Installation details
 
-- **Distribution and edition:** <!-- e.g. distribution, release, and GNOME edition -->
+- **Distribution and edition:** Prefer an Ubuntu LTS release for its wide software availability and `.deb` package support. Fedora Workstation is an alternative. Record the chosen distribution and release here.
 - **Installation image/source:**
 - **Installer choices:** <!-- disk layout, encryption, user account, and other choices -->
 - **Hardware notes:** <!-- graphics, Wi-Fi, printer, or other device requirements -->
